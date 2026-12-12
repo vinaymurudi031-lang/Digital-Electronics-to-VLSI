@@ -1,0 +1,16 @@
+
+module logic_gates_dataflow(
+    input A, B,
+    output Y_AND, Y_OR, Y_NOT,
+    output Y_NAND, Y_NOR, Y_XOR, Y_XNOR
+);
+
+assign Y_AND  = A & B;
+assign Y_OR   = A | B;
+assign Y_NOT  = ~A;
+assign Y_NAND = ~(A & B);
+assign Y_NOR  = ~(A | B);
+assign Y_XOR  = A ^ B;
+assign Y_XNOR = ~(A ^ B);
+
+endmodule

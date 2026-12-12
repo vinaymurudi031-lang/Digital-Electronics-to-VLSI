@@ -1,0 +1,131 @@
+$date
+	Sun Dec 13 00:25:55 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module logic_gates_tb $end
+$var wire 7 ! gate_out [6:0] $end
+$var wire 7 " data_out [6:0] $end
+$var wire 7 # behavior_out [6:0] $end
+$var reg 1 $ A $end
+$var reg 1 % B $end
+$var integer 32 & errors [31:0] $end
+$var integer 32 ' i [31:0] $end
+$scope module B1 $end
+$var wire 1 $ A $end
+$var wire 1 % B $end
+$var reg 1 ( Y_AND $end
+$var reg 1 ) Y_NAND $end
+$var reg 1 * Y_NOR $end
+$var reg 1 + Y_NOT $end
+$var reg 1 , Y_OR $end
+$var reg 1 - Y_XNOR $end
+$var reg 1 . Y_XOR $end
+$upscope $end
+$scope module D1 $end
+$var wire 1 $ A $end
+$var wire 1 % B $end
+$var wire 1 / Y_AND $end
+$var wire 1 0 Y_NAND $end
+$var wire 1 1 Y_NOR $end
+$var wire 1 2 Y_NOT $end
+$var wire 1 3 Y_OR $end
+$var wire 1 4 Y_XNOR $end
+$var wire 1 5 Y_XOR $end
+$upscope $end
+$scope module G1 $end
+$var wire 1 $ A $end
+$var wire 1 % B $end
+$var wire 1 6 Y_AND $end
+$var wire 1 7 Y_NAND $end
+$var wire 1 8 Y_NOR $end
+$var wire 1 9 Y_NOT $end
+$var wire 1 : Y_OR $end
+$var wire 1 ; Y_XNOR $end
+$var wire 1 < Y_XOR $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0<
+1;
+0:
+19
+18
+17
+06
+05
+14
+03
+12
+11
+10
+0/
+0.
+1-
+0,
+1+
+1*
+1)
+0(
+b0 '
+b0 &
+0%
+0$
+b11101 #
+b11101 "
+b11101 !
+$end
+#10
+01
+04
+0-
+1.
+0*
+b111010 #
+1,
+13
+b111010 "
+15
+1:
+08
+1<
+b111010 !
+0;
+1%
+b1 '
+#20
+b101010 "
+02
+b101010 !
+09
+b101010 #
+0+
+1$
+0%
+b10 '
+#30
+00
+14
+1-
+0.
+0)
+b1100001 #
+1(
+1/
+b1100001 "
+05
+16
+07
+0<
+b1100001 !
+1;
+1%
+b11 '
+#40
+b100 '
